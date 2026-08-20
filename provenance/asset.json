@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "fileTitle": "File:(Landscape of La Palma Island, Canary Islands) - DPLA - 2f3e7be7592ca616e9f0d2973757d031.jpg",
+  "localPath": "assets/la-palma-landscape-1967.jpg",
+  "commonsPage": "https://commons.wikimedia.org/wiki/File:(Landscape_of_La_Palma_Island,_Canary_Islands)_-_DPLA_-_2f3e7be7592ca616e9f0d2973757d031.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/%28Landscape_of_La_Palma_Island%2C_Canary_Islands%29_-_DPLA_-_2f3e7be7592ca616e9f0d2973757d031.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "wikimediaPageId": 189467487,
+  "creator": "Carlquist, Sherwin John, 1930-2021",
+  "date": "1967-06",
+  "description": "Landscape near Volcan San Antonio on La Palma Island, with terraced cultivated plots, pine forests, white/red-roof buildings, and volcanic soils.",
+  "rights": {
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "attributionRequired": true,
+    "modificationStatus": "unmodified"
+  },
+  "acquisition": {
+    "retrievalVerifiedAt": "2026-08-20T17:16:06Z",
+    "method": "HTTPS GET",
+    "client": "curl --fail --location --proto '=https' --tlsv1.2",
+    "httpStatus": 200,
+    "responseContentType": "image/jpeg",
+    "downloadedBytes": 203834,
+    "effectiveUrlMatchedOriginalUrl": true
+  },
+  "integrity": {
+    "mime": "image/jpeg",
+    "byteLength": 203834,
+    "width": 1500,
+    "height": 1505,
+    "jpegMagicPrefixHex": "ffd8ffe201f04943435f50524f46494c",
+    "sha1": "7ca4aeb843c1947e1ef3cc918811013971f3051d",
+    "sha256": "9ad1e873cdfbcddd1eec61fecf38a36463a781d4db69960a8ad9b9c7ffc2379e"
+  }
+}
